@@ -1,0 +1,21 @@
+[project]
+name = "furnishka-lead-fetcher"
+version = "0.1.0"
+description = "Meta Lead Ads ETL pipeline for Furnishka CRM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "psycopg2-binary>=2.9.9",
+    "jupyter>=1.0.0",
+    "ipykernel>=6.29.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
